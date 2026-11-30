@@ -1,0 +1,38 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+# Drafts and backups of scripts/nb.py
+notebooks/_drafts/
+
+# Datos y modelos (pueden ser pesados)
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+!**/.gitkeep
+
+# MLflow (base de corridas y artefactos locales)
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Variables de entorno
+.env
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Archivos de submission (se generan localmente)
+submissions/*.csv

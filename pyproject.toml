@@ -1,0 +1,12 @@
+[project]
+name = "predicting-credit-card-fraud"
+version = "0.1.0"
+description = "Modelo de Machine Learning para detectar fraude en tarjetas de crédito"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
